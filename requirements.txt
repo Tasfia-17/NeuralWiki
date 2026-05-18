@@ -1,0 +1,6 @@
+hydradb-sdk==0.1.10
+openai>=1.0.0
+python-dotenv>=1.0.0
+runwayml>=0.1.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
