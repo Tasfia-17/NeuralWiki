@@ -4,7 +4,7 @@ Knowledge you can stand inside.
 
 NeuralWiki is an AI agent that turns any concept into a 360-degree world you explore in real time. Type "Quantum Entanglement" and you are standing inside a cosmic panorama, surrounded by floating concept nodes, connected by glowing relationship edges. Click a node and the world evolves around it.
 
-Built for the Build X-Agent Hackathon, May 2026.
+Built for the Build X-Agent Hackathon (xagt.ai).
 
 ---
 
@@ -227,4 +227,4 @@ Epistemic conflict is not just a data property -- it drives the visual atmospher
 
 ---
 
-Built for the Build X-Agent Hackathon -- Builder Track -- May 2026
+Built for the Build X-Agent Hackathon (xagt.ai) -- Builder Track
