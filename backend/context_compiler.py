@@ -352,7 +352,7 @@ async def _build_panorama_prompt(
     )
 
     response = await openai.chat.completions.create(
-        model="openai/gpt-4.5-preview",
+        model="openai/gpt-4o",
         messages=[
             {"role": "system", "content": PANORAMA_SYSTEM_PROMPT},
             {"role": "user",   "content": user_prompt},
