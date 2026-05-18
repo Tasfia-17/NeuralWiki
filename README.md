@@ -95,7 +95,7 @@ During the demo, 90% of visuals load from cache instantly. 10% generate live to 
 
 - Python 3.12+
 - HydraDB account (hydradb.io)
-- OpenAI API key
+- OpenRouter API key (openrouter.ai) -- routes to GPT-4.5
 - Runway ML API key
 
 ### Install
@@ -116,7 +116,7 @@ cp backend/.env.example backend/.env
 ```
 HYDRA_DB_API_KEY=your_key
 TENANT_ID=neuralwiki
-OPENAI_API_KEY=your_key
+OPENROUTER_API_KEY=your_key
 RUNWAYML_API_SECRET=your_key
 ```
 

@@ -18,7 +18,11 @@ load_dotenv()
 
 TENANT_ID = os.environ["TENANT_ID"]
 hydra  = AsyncHydraDB(token=os.environ["HYDRA_DB_API_KEY"])
-openai = AsyncOpenAI(api_key=os.environ["OPENAI_API_KEY"])
+openai = AsyncOpenAI(
+    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url="https://openrouter.ai/api/v1",
+    default_headers={"HTTP-Referer": "https://github.com/Tasfia-17/NeuralWiki"},
+)
 
 # ── Spatial profiles per entity type ─────────────────────────────────────────
 # form      → visual metaphor in the panorama cityscape
@@ -348,7 +352,7 @@ async def _build_panorama_prompt(
     )
 
     response = await openai.chat.completions.create(
-        model="gpt-4o-mini",
+        model="openai/gpt-4.5-preview",
         messages=[
             {"role": "system", "content": PANORAMA_SYSTEM_PROMPT},
             {"role": "user",   "content": user_prompt},
